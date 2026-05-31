@@ -1,0 +1,22 @@
+# Android
+*.class
+*.apk
+*.ap_
+*.dex
+*.so
+bin/
+gen/
+out/
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Kotlin
+*.kotlin_module
+
+# Secrets
+local.properties
+google-services.json

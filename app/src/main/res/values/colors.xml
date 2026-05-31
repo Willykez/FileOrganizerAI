@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand green -->
+    <color name="colorPrimary">#1B6E38</color>
+    <color name="colorPrimaryDark">#0D4A24</color>
+    <color name="colorPrimaryLight">#D0EDD8</color>
+
+    <!-- Accent / secondary -->
+    <color name="colorAccent">#00897B</color>
+    <color name="colorSecondary">#00796B</color>
+
+    <!-- Surfaces -->
+    <color name="colorBackground">#F0F5F1</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardStroke">#CCDDD0</color>
+    <color name="colorDivider">#DEE8E1</color>
+
+    <!-- Semantic -->
+    <color name="colorSuccess">#1B5E20</color>
+    <color name="colorError">#B71C1C</color>
+    <color name="colorWarning">#E65100</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#5C6B5E</color>
+    <color name="colorTextHint">#9EB3A4</color>
+
+    <!-- Control highlight (ripple, checkbox tint, etc.) -->
+    <color name="colorControlHighlight">#33A5D6A7</color>
+    <color name="colorControlNormal">#1B6E38</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">File Organizer AI</string>
+    <string name="scan_button">Scan Storage</string>
+    <string name="execute_button">Execute Selected</string>
+    <string name="ai_hint">Ask AI to organize, clean, or analyze…</string>
+    <string name="search_hint">Search commands…</string>
+    <string name="no_metadata">Scan storage first to index your files.</string>
+    <string name="confirm_title">Confirm Execution</string>
+    <string name="scan_complete">Scan complete!</string>
+</resources>
